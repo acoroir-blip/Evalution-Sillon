@@ -1,0 +1,140 @@
+body{
+    background-color: gray;
+}
+.overholl{
+    width: 1280px;
+    height: 812px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.toppage{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 69px;
+}
+.lefttop{
+    padding-left: 80px;
+    font-size: 43px;
+    color: #24489C;
+    font-weight: bold;
+}
+.righttop{
+    padding-right: 80px;
+    font-size: 16px;
+    color: #202421;
+}
+.album{
+    width: 1030px;
+    height: 414px;
+    margin: 39px 0px 40px 80px;
+    display: flex;
+}
+.picturealbum{
+    width: 552px;
+}
+.picture{
+    width: 100%;
+    height: 100%;
+}
+.presentation{
+    display: flex;
+    flex-direction: column;
+    margin: 24px 0px 15px 69px;
+    width: 409px;
+    height: 375px;
+}
+.nameproduct{
+    font-size: 13px;
+    font-weight: bold;
+    color: #24489C;
+    margin-bottom: 9px;
+}
+.nametitle{
+    font-size:58px ;
+    font-weight:bold ;
+    color:#202421 ;
+    margin-bottom: 3px;
+}
+.singer{
+    font-size:26px ;
+    color: #24489C;
+    margin-bottom: 30px;
+}
+.description{
+    font-size:18px ;
+    color:#202421 ;
+    margin-bottom: 20px;
+}
+.price{
+    font-size: 28px;
+    font-weight:bold ;
+    color:#202421 ;
+    margin-bottom: 15px;
+}
+.boxe{
+    width: 165px;
+    height: 48px;
+    background-color: #24489C;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.textboxe{
+    font-size: 16px;
+    font-weight:bold ;
+    color:#ffff ;    
+}
+.ligne{
+    width: 100%;
+    height: 1px;
+    background-color:#D6D5CD ;
+}
+.lestitres{
+    width: 1120px;
+    height: 191px;
+    margin-left: 80px;
+    margin-bottom: 45px;
+}
+.titre{
+    font-size: 32px;
+    font-weight:bold ;
+    color:#202421 ; 
+    margin-bottom: 22px;
+}
+.faces{
+    display: flex;
+    justify-content: space-between;
+}
+.faceA{
+    width: 522px;
+    height: 108px;
+}
+.faceB{
+    width: 522px;
+    height: 108px;
+}
+.face{
+    font-size: 18px;
+    color: #202421;
+}
+.titreface{
+    font-size: 13px;
+    font-weight:bold ;
+    color: #24489C;
+}
+.hours{
+    font-size: 16px;
+    color: #61645E;    
+}
+.sousface{
+    display: flex;
+    justify-content: space-between;
+}
+.lignenoir{
+    width: 100%;
+    height: 1px;
+    background-color:#202421;
+}
